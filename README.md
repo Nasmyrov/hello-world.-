@@ -1,5 +1,18 @@
 
 
+- [ChromeDevTools /chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+- [helm /helm](https://github.com/helm/helm)
+- [RinDig /icm-architect](https://github.com/RinDig/icm-architect)
+- [ruvnet /ruflo](https://github.com/ruvnet/ruflo)
+- [prettier /prettier](https://github.com/prettier/prettier)
+- [fluxcd /flux2](https://github.com/fluxcd/flux2)
+- [rohitg00 /ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)
+- [thesysdev /openui](https://github.com/thesysdev/openui)
+- [elastic /elasticsearch](https://github.com/elastic/elasticsearch)
+- [nodejs /node](https://github.com/nodejs/node)
+
+
+
 - [RinDig /icm-architect](https://github.com/RinDig/icm-architect)
 - [Niko1221 /Strata](https://github.com/Niko1221/Strata)
 - [bitcoin /bitcoin](https://github.com/bitcoin/bitcoin)
