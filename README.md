@@ -1,5 +1,18 @@
 
 
+- [magnitudedev /magnitude](https://github.com/magnitudedev/magnitude)
+- [BitterSecurity /Decepticon](https://github.com/BitterSecurity/Decepticon)
+- [unslothai /unsloth](https://github.com/unslothai/unsloth)
+- [hindsightai /hindsight](https://github.com/hindsightai/hindsight)
+- [ruvnet /ruflo](https://github.com/ruvnet/ruflo)
+- [mksglu /context-mode](https://github.com/mksglu/context-mode)
+- [PurpleDoubleD /locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)
+- [langbot-app /LangBot](https://github.com/langbot-app/LangBot)
+- [ethanplusai /sellbird](https://github.com/ethanplusai/sellbird)
+- [rancher /rancher](https://github.com/rancher/rancher)
+
+
+
 - [ChromeDevTools /chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 - [helm /helm](https://github.com/helm/helm)
 - [RinDig /icm-architect](https://github.com/RinDig/icm-architect)
