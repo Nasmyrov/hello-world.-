@@ -1,5 +1,18 @@
 
 
+- [mksglu /context-mode](https://github.com/mksglu/context-mode)
+- [cloudflare /security-audit-skill](https://github.com/cloudflare/security-audit-skill)
+- [langbot-app /LangBot](https://github.com/langbot-app/LangBot)
+- [koala73 /worldmonitor](https://github.com/koala73/worldmonitor)
+- [KKKKhazix /khazix-skills](https://github.com/KKKKhazix/khazix-skills)
+- [hindsightai /hindsight](https://github.com/hindsightai/hindsight)
+- [forcedotcom /sf-skills](https://github.com/forcedotcom/sf-skills)
+- [MiniMax-AI /minimax-code](https://github.com/MiniMax-AI/minimax-code)
+- [MervinPraison /PraisonAI](https://github.com/MervinPraison/PraisonAI)
+- [DietrichGebert /ponytail](https://github.com/DietrichGebert/ponytail)
+
+
+
 - [langbot-app /LangBot](https://github.com/langbot-app/LangBot)
 - [magnitudedev /magnitude](https://github.com/magnitudedev/magnitude)
 - [mksglu /context-mode](https://github.com/mksglu/context-mode)
