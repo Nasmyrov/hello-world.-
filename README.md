@@ -1,6 +1,19 @@
 
 
 - [mksglu /context-mode](https://github.com/mksglu/context-mode)
+- [DietrichGebert /ponytail](https://github.com/DietrichGebert/ponytail)
+- [cloudflare /security-audit-skill](https://github.com/cloudflare/security-audit-skill)
+- [twobirdsfly /Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
+- [koala73 /worldmonitor](https://github.com/koala73/worldmonitor)
+- [KeygraphHQ /shannon](https://github.com/KeygraphHQ/shannon)
+- [AlexsJones /llmfit](https://github.com/AlexsJones/llmfit)
+- [NousResearch /hermes-agent](https://github.com/NousResearch/hermes-agent)
+- [shiyu-coder /Kronos](https://github.com/shiyu-coder/Kronos)
+- [MervinPraison /PraisonAI](https://github.com/MervinPraison/PraisonAI)
+
+
+
+- [mksglu /context-mode](https://github.com/mksglu/context-mode)
 - [zed-industries /gpui](https://github.com/zed-industries/gpui)
 - [langbot-app /LangBot](https://github.com/langbot-app/LangBot)
 - [BaaRai /ARTEX](https://github.com/BaaRai/ARTEX)
