@@ -13,6 +13,19 @@
 
 
 
+- [heygen-com /hyperframes](https://github.com/heygen-com/hyperframes)
+- [mksglu /context-mode](https://github.com/mksglu/context-mode)
+- [abhinavxd /libredesk](https://github.com/abhinavxd/libredesk)
+- [horizon-rust /horizon](https://github.com/horizon-rust/horizon)
+- [openai /skills](https://github.com/openai/skills)
+- [Alishahryar1 /free-claude-code](https://github.com/Alishahryar1/free-claude-code)
+- [twobirdsfly /Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
+- [AlexsJones /llmfit](https://github.com/AlexsJones/llmfit)
+- [KeygraphHQ /shannon](https://github.com/KeygraphHQ/shannon)
+- [NousResearch /hermes-agent](https://github.com/NousResearch/hermes-agent)
+
+
+
 - [mksglu /context-mode](https://github.com/mksglu/context-mode)
 - [DietrichGebert /ponytail](https://github.com/DietrichGebert/ponytail)
 - [cloudflare /security-audit-skill](https://github.com/cloudflare/security-audit-skill)
