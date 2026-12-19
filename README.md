@@ -52,6 +52,19 @@
 
 
 
+- [mattpocock /skills](https://github.com/mattpocock/skills)
+- [Leonxlnx /cinetic](https://github.com/Leonxlnx/cinetic)
+- [openai /plugins](https://github.com/openai/plugins)
+- [php /php-src](https://github.com/php/php-src)
+- [google-gemini /gemini-skills](https://github.com/google-gemini/gemini-skills)
+- [commaai /openpilot](https://github.com/commaai/openpilot)
+- [shanraisshan /claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
+- [obra /superpowers](https://github.com/obra/superpowers)
+- [unitycatalog /unitycatalog](https://github.com/unitycatalog/unitycatalog)
+- [fastrepl /anarlog](https://github.com/fastrepl/anarlog)
+
+
+
 - [openai /plugins](https://github.com/openai/plugins)
 - [mattpocock /skills](https://github.com/mattpocock/skills)
 - [shanraisshan /claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
