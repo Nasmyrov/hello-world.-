@@ -1,5 +1,18 @@
 
 
+- [sickn33 /agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+- [Leonxlnx /cinetic](https://github.com/Leonxlnx/cinetic)
+- [google /GNM](https://github.com/google/GNM)
+- [openhackai /OpenHack](https://github.com/openhackai/OpenHack)
+- [debpalash /VoiceStudio](https://github.com/debpalash/VoiceStudio)
+- [fastrepl /anarlog](https://github.com/fastrepl/anarlog)
+- [HKUDS /Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+- [NVIDIA /garak](https://github.com/NVIDIA/garak)
+- [scenario-labs /skills](https://github.com/scenario-labs/skills)
+- [affaan-m /ECC](https://github.com/affaan-m/ECC)
+
+
+
 - [Leonxlnx /cinetic](https://github.com/Leonxlnx/cinetic)
 - [google /GNM](https://github.com/google/GNM)
 - [openhackai /OpenHack](https://github.com/openhackai/OpenHack)
