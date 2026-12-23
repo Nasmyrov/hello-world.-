@@ -16,6 +16,19 @@
 - [NVIDIA /NOCA](https://github.com/NVIDIA/NOCA)
 - [google /GNM](https://github.com/google/GNM)
 - [deepseek-ai /3FS](https://github.com/deepseek-ai/3FS)
+- [google /skills](https://github.com/google/skills)
+- [sickn33 /agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+- [HKUDS /Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+- [NVIDIA /garak](https://github.com/NVIDIA/garak)
+- [google-research /harness2](https://github.com/google-research/harness2)
+- [alibaba /open-code-review](https://github.com/alibaba/open-code-review)
+- [openhackai /OpenHack](https://github.com/openhackai/OpenHack)
+
+
+
+- [NVIDIA /NOCA](https://github.com/NVIDIA/NOCA)
+- [google /GNM](https://github.com/google/GNM)
+- [deepseek-ai /3FS](https://github.com/deepseek-ai/3FS)
 - [kalil0321 /reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
 - [google /skills](https://github.com/google/skills)
 - [HKUDS /Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
