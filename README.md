@@ -1,5 +1,18 @@
 
 
+- [nextlevelbuilder /ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+- [google-gemini /demolab](https://github.com/google-gemini/demolab)
+- [google /skills](https://github.com/google/skills)
+- [NVIDIA /NOCA](https://github.com/NVIDIA/NOCA)
+- [earendil-works /pi](https://github.com/earendil-works/pi)
+- [stablyai /orca](https://github.com/stablyai/orca)
+- [kalil0321 /reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+- [f /prompts.chat](https://github.com/f/prompts.chat)
+- [hacksider /Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)
+- [alibaba /open-code-review](https://github.com/alibaba/open-code-review)
+
+
+
 - [mlflow /mlflow](https://github.com/mlflow/mlflow)
 - [pydantic /pydantic](https://github.com/pydantic/pydantic)
 - [apache /kafka](https://github.com/apache/kafka)
