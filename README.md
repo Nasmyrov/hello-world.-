@@ -13,6 +13,19 @@
 
 
 
+- [mlflow /mlflow](https://github.com/mlflow/mlflow)
+- [pydantic /pydantic](https://github.com/pydantic/pydantic)
+- [apache /kafka](https://github.com/apache/kafka)
+- [solidjs /solid](https://github.com/solidjs/solid)
+- [sveltejs /svelte](https://github.com/sveltejs/svelte)
+- [golang /go](https://github.com/golang/go)
+- [dmlc /xgboost](https://github.com/dmlc/xgboost)
+- [vllm-project /vllm](https://github.com/vllm-project/vllm)
+- [n8n-io /n8n](https://github.com/n8n-io/n8n)
+- [electron /electron](https://github.com/electron/electron)
+
+
+
 - [NVIDIA /NOCA](https://github.com/NVIDIA/NOCA)
 - [google /GNM](https://github.com/google/GNM)
 - [deepseek-ai /3FS](https://github.com/deepseek-ai/3FS)
