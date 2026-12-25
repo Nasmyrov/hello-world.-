@@ -13,6 +13,19 @@
 
 
 
+- [ccch1mneyyy /dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)
+- [google-gemini /demolab](https://github.com/google-gemini/demolab)
+- [alibaba /open-code-review](https://github.com/alibaba/open-code-review)
+- [mlflow /mlflow](https://github.com/mlflow/mlflow)
+- [nextlevelbuilder /ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+- [kalil0321 /reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
+- [Gamer92000 /echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist)
+- [ccch1mneyyy /dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)
+- [pydantic /monty](https://github.com/pydantic/monty)
+- [armanlife /arman-vpn-client](https://github.com/armanlife/arman-vpn-client)
+
+
+
 - [nextlevelbuilder /ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 - [google-gemini /demolab](https://github.com/google-gemini/demolab)
 - [google /skills](https://github.com/google/skills)
