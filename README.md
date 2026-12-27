@@ -2,6 +2,19 @@
 
 - [Thysrael /Horizon](https://github.com/Thysrael/Horizon)
 - [0x0funky /agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
+- [Panniantong /Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+- [sergebulaev /linkedin-skills](https://github.com/sergebulaev/linkedin-skills)
+- [google /or-tools](https://github.com/google/or-tools)
+- [opendatalab /MinerU](https://github.com/opendatalab/MinerU)
+- [google-gemini /demolab](https://github.com/google-gemini/demolab)
+- [openai /whisper](https://github.com/openai/whisper)
+- [HeyPuter /everything](https://github.com/HeyPuter/everything)
+- [lusor-ai /lusor](https://github.com/lusor-ai/lusor)
+
+
+
+- [Thysrael /Horizon](https://github.com/Thysrael/Horizon)
+- [0x0funky /agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 - [nextlevelbuilder /ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 - [google /or-tools](https://github.com/google/or-tools)
 - [kalil0321 /reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
