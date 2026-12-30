@@ -1,5 +1,18 @@
 
 
+- [cursor /plugins](https://github.com/cursor/plugins)
+- [0x0funky /agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
+- [mattpocock /skills](https://github.com/mattpocock/skills)
+- [OpenBMB /VoxCPM](https://github.com/OpenBMB/VoxCPM)
+- [pbakaus /impeccable](https://github.com/pbakaus/impeccable)
+- [BitterSecurity /Decepticon](https://github.com/BitterSecurity/Decepticon)
+- [infiniflow /ragflow](https://github.com/infiniflow/ragflow)
+- [thisnick /agent-wechat](https://github.com/thisnick/agent-wechat)
+- [coreyhaines31 /marketingskills](https://github.com/coreyhaines31/marketingskills)
+- [opendatalab /MinerU](https://github.com/opendatalab/MinerU)
+
+
+
 - [0x0funky /agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)
 - [BitterSecurity /Decepticon](https://github.com/BitterSecurity/Decepticon)
 - [Thysrael /Horizon](https://github.com/Thysrael/Horizon)
